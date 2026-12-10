@@ -4,73 +4,171 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>BookedBack | Turn Missed Calls Into Booked Business</title>
-<meta name="description" content="BookedBack helps businesses recover missed calls and turn lost opportunities into booked appointments.">
+<title>BookedBack | Lead Recovery for Growing Businesses</title>
+<meta name="description" content="BookedBack helps businesses recover missed calls, follow up with leads and turn more opportunities into customers.">
 <style>
-* { box-sizing: border-box; margin: 0; padding: 0; }
-body { font-family: Arial, sans-serif; color: #172033; line-height: 1.6; }
-header { padding: 22px 8%; display: flex; justify-content: space-between; align-items: center; background: #fff; }
-.logo { font-size: 27px; font-weight: 800; color: #14233e; }
-.logo span { color: #18a879; }
-nav a { margin-left: 25px; color: #26344b; text-decoration: none; font-weight: 600; }
-.hero { background: #14233e; color: white; padding: 100px 8%; text-align: center; }
-.hero h1 { font-size: clamp(38px, 6vw, 62px); line-height: 1.1; max-width: 850px; margin: auto; }
-.hero p { font-size: 20px; color: #d5deeb; max-width: 650px; margin: 25px auto; }
-.btn { display: inline-block; background: #18a879; color: white; padding: 15px 27px; border-radius: 7px; text-decoration: none; font-weight: bold; }
-section { padding: 75px 8%; text-align: center; }
-h2 { font-size: 34px; margin-bottom: 18px; }
-.intro { max-width: 700px; margin: 0 auto 35px; color: #596579; font-size: 18px; }
-.cards { display: grid; grid-template-columns: repeat(auto-fit,minmax(220px,1fr)); gap: 22px; max-width: 1050px; margin: auto; }
-.card { background: #f3f6fa; padding: 30px; border-radius: 10px; text-align: left; }
-.card h3 { margin-bottom: 12px; color: #14233e; }
-.card p { color: #596579; }
-.dark { background: #f3f6fa; }
-.cta { background: #14233e; color: white; }
-.cta p { color: #d5deeb; margin: 15px auto 25px; }
-footer { background: #0d192c; color: #b8c4d5; padding: 25px 8%; text-align: center; font-size: 14px; }
-@media(max-width:600px) { header { flex-direction: column; gap: 12px; } nav a { margin: 0 8px; } .hero { padding: 75px 7%; } }
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,sans-serif;color:#17243b;line-height:1.6}
+header{padding:22px 8%;display:flex;justify-content:space-between;align-items:center}
+.logo{font-size:28px;font-weight:800;color:#14233e}
+.logo span{color:#18a879}
+nav a{margin-left:22px;text-decoration:none;color:#26344b;font-weight:600}
+.hero{background:#14233e;color:white;text-align:center;padding:100px 8%}
+.hero h1{font-size:clamp(38px,6vw,62px);line-height:1.12;max-width:900px;margin:auto}
+.hero p{font-size:20px;color:#d5deeb;max-width:700px;margin:25px auto}
+.btn{display:inline-block;background:#18a879;color:white;padding:15px 26px;border-radius:7px;text-decoration:none;font-weight:bold}
+section{padding:75px 8%;text-align:center}
+h2{font-size:34px;margin-bottom:18px}
+.intro{max-width:720px;margin:0 auto 38px;color:#596579;font-size:18px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px;max-width:1100px;margin:auto}
+.card{background:#f3f6fa;padding:30px;border-radius:10px;text-align:left}
+.card h3{margin-bottom:12px;color:#14233e}
+.card p{color:#596579}
+.dark{background:#f3f6fa}
+.price{font-size:34px;font-weight:800;color:#18a879;margin:12px 0}
+.card ul{text-align:left;padding-left:20px;margin-top:15px;color:#596579}
+.pricing .card{text-align:center}
+.pricing .card ul{text-align:left}
+.featured{border:2px solid #18a879}
+.steps{max-width:850px;margin:auto;text-align:left}
+.step{padding:20px 0;border-bottom:1px solid #dce2eb}
+.step h3{margin-bottom:6px}
+.cta{background:#14233e;color:white}
+.cta p{color:#d5deeb;margin:15px auto 25px;max-width:650px}
+.note{font-size:13px;color:#718096;margin-top:20px}
+footer{background:#0d192c;color:#b8c4d5;padding:25px 8%;text-align:center;font-size:14px}
+@media(max-width:650px){
+header{flex-direction:column;gap:12px}
+nav a{margin:0 7px;font-size:14px}
+.hero{padding:75px 7%}
+}
 </style>
 </head>
 <body>
+
 <header>
 <div class="logo">Booked<span>Back</span></div>
-<nav><a href="#how">How It Works</a><a href="#benefits">Benefits</a><a href="#contact">Contact</a></nav>
+<nav>
+<a href="#services">Services</a>
+<a href="#how">How It Works</a>
+<a href="#pricing">Pricing</a>
+</nav>
 </header>
 
 <div class="hero">
-<h1>Stop Losing Business to Missed Calls.</h1>
-<p>Every missed call could be a missed customer. BookedBack helps businesses reconnect with those opportunities and turn missed calls into booked appointments.</p>
+<h1>Stop Losing Leads. Start Winning Back Business.</h1>
+<p>You're already spending time and money attracting customers. BookedBack helps you reconnect with the ones who slipped through the cracks.</p>
 <a class="btn" href="#contact">Let's Talk About Your Business</a>
 </div>
 
-<section id="how">
-<h2>Every Missed Call Is an Opportunity.</h2>
-<p class="intro">You're busy running your business. But when customers call and nobody answers, they often move on to the next company. That's where BookedBack comes in.</p>
+<section id="services">
+<h2>More Leads Don't Always Mean More Customers.</h2>
+<p class="intro">Sometimes the next customer is already in your inbox, call history or CRM. They just need someone to follow up.</p>
 <div class="cards">
-<div class="card"><h3>1. A Call Is Missed</h3><p>A potential customer calls while your team is busy, unavailable, or helping another customer.</p></div>
-<div class="card"><h3>2. We Help Reconnect</h3><p>Our missed-call recovery process helps businesses follow up with potential customers.</p></div>
-<div class="card"><h3>3. More Opportunities</h3><p>Turn missed connections into conversations, appointments, and potential revenue.</p></div>
+<div class="card">
+<h3>Missed Calls</h3>
+<p>Reconnect with potential customers who called but couldn't reach your team.</p>
+</div>
+<div class="card">
+<h3>Unanswered Inquiries</h3>
+<p>Follow up with people who submitted website forms or requested information.</p>
+</div>
+<div class="card">
+<h3>Unbooked Estimates</h3>
+<p>Reach back out to prospects who requested a quote but never scheduled.</p>
+</div>
+<div class="card">
+<h3>Older Leads</h3>
+<p>Revisit eligible past inquiries that never turned into paying customers.</p>
+</div>
+<div class="card">
+<h3>Unfinished Bookings</h3>
+<p>Reconnect with people who expressed interest but never completed an appointment request.</p>
+</div>
+<div class="card">
+<h3>Follow-Up Management</h3>
+<p>Build a consistent process so promising leads don't get forgotten.</p>
+</div>
 </div>
 </section>
 
-<section class="dark" id="benefits">
-<h2>Your Business Deserves Every Opportunity.</h2>
-<p class="intro">BookedBack is designed for businesses that depend on phone calls to bring in new customers.</p>
-<div class="cards">
-<div class="card"><h3>Recover Lost Leads</h3><p>Reconnect with people who tried to reach your business.</p></div>
-<div class="card"><h3>Save Time</h3><p>Build a better follow-up process without adding more work to your day.</p></div>
-<div class="card"><h3>Capture More Business</h3><p>Give potential customers another opportunity to connect with you.</p></div>
+<section class="dark" id="how">
+<h2>How BookedBack Works</h2>
+<p class="intro">A simple process designed to help businesses get more value from the leads they already have.</p>
+<div class="steps">
+<div class="step">
+<h3>1. We Learn About Your Business</h3>
+<p>We review your lead sources, current follow-up process and biggest opportunities.</p>
 </div>
+<div class="step">
+<h3>2. We Organize Your Leads</h3>
+<p>We establish a process for identifying missed opportunities and prioritizing follow-ups.</p>
+</div>
+<div class="step">
+<h3>3. We Follow Up</h3>
+<p>We help reconnect with eligible prospects through approved communication channels.</p>
+</div>
+<div class="step">
+<h3>4. We Track the Results</h3>
+<p>We report on follow-up activity, responses and appointments generated.</p>
+</div>
+</div>
+</section>
+
+<section id="pricing" class="pricing">
+<h2>Simple Monthly Plans</h2>
+<p class="intro">Start with the level of lead recovery support your business needs.</p>
+<div class="cards">
+<div class="card">
+<h3>Starter</h3>
+<div class="price">$299<small>/mo</small></div>
+<p>For smaller businesses ready to improve follow-up.</p>
+<ul>
+<li>One lead source</li>
+<li>Lead organization</li>
+<li>Follow-up management</li>
+<li>Monthly activity report</li>
+</ul>
+</div>
+<div class="card featured">
+<h3>Growth</h3>
+<div class="price">$499<small>/mo</small></div>
+<p>For growing businesses with more opportunities to recover.</p>
+<ul>
+<li>Up to two lead sources</li>
+<li>Lead organization</li>
+<li>Ongoing follow-up management</li>
+<li>Response tracking</li>
+<li>Monthly performance report</li>
+</ul>
+</div>
+<div class="card">
+<h3>Premium</h3>
+<div class="price">$799<small>/mo</small></div>
+<p>For businesses that need broader follow-up support.</p>
+<ul>
+<li>Up to three lead sources</li>
+<li>Expanded lead recovery process</li>
+<li>Follow-up management</li>
+<li>Response and appointment tracking</li>
+<li>Monthly strategy review</li>
+</ul>
+</div>
+</div>
+<p class="note">Proposed starting prices. Final services, lead volumes and communication costs will be agreed upon before onboarding.</p>
 </section>
 
 <section class="cta" id="contact">
-<h2>Let's Stop Leaving Business on the Table.</h2>
-<p>Want to see how BookedBack could work for your business?</p>
-<a class="btn" href="mailto:hello@bookedback.com?subject=BookedBack%20Inquiry">Get in Touch</a>
+<h2>How Many Opportunities Are You Missing?</h2>
+<p>Let's look at your current follow-up process and see where BookedBack could help your business recover more opportunities.</p>
+<a class="btn" href="mailto:hello@bookedback.com?subject=BookedBack%20Consultation">Request a Consultation</a>
+<p class="note">Contact email is a temporary placeholder and must be replaced before launch promotion.</p>
 </section>
 
 <footer>
 <p>© 2026 BookedBack. All rights reserved.</p>
+<p>Lead Recovery. Better Follow-Up. More Opportunities.</p>
 </footer>
+
 </body>
 </html>
