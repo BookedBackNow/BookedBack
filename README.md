@@ -1,2 +1,27 @@
 # BookedBack
-BookedBack helps home service businesses recover missed opportunities with better lead follow-up systems. Ad Ad options Learn more
+
+BookedBack helps businesses organize existing inquiries, identify follow-up opportunities, and track what happens next.
+
+## What is in this repository
+
+- `index.html` — public-facing website.
+- `docs/OPERATIONS.md` — internal lead-handling and reporting procedure.
+- `docs/CLIENT-ONBOARDING.md` — checklist for confirming a client's workflow before launch.
+
+## Current launch status
+
+The website source is in this repository. The lead intake form, response spreadsheet, master spreadsheet, and Apps Script automation are separate Google assets and must be tested together before live customer data is used.
+
+Do not treat the automation as production-ready until the form-to-master flow, field mapping, duplicate handling, permission hold, and notification process have all been tested successfully.
+
+## Important operating rules
+
+- Unknown, missing, or No contact permission means hold. Never assume permission.
+- Do not contact a lead until the client has confirmed authority, channel permissions, and approved the next step.
+- Do not put real customer data, credentials, or private client records in this repository.
+- BookedBack does not guarantee bookings, revenue, or a particular recovery rate.
+- Pricing shown on the website is labeled as proposed starting pricing, not a final offer.
+
+## Launch checklist
+
+See [Operations Playbook](docs/OPERATIONS.md) and [Client Onboarding Checklist](docs/CLIENT-ONBOARDING.md).
