@@ -7,6 +7,7 @@ BookedBack helps businesses organize existing inquiries, identify follow-up oppo
 - `index.html` — public-facing website.
 - `docs/OPERATIONS.md` — internal lead-handling and reporting procedure.
 - `docs/CLIENT-ONBOARDING.md` — checklist for confirming a client's workflow before launch.
+- `docs/LAUNCH-TEST-PLAN.md` — step-by-step checks for verifying the intake integration before launch.
 
 ## Current launch status
 
