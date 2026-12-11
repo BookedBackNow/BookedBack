@@ -10,6 +10,8 @@ BookedBack helps businesses organize existing inquiries, identify follow-up oppo
 - `docs/LAUNCH-TEST-PLAN.md` — step-by-step checks for verifying the intake integration before launch.
 - `docs/SALES-CALL-GUIDE.md` — discovery call questions and a safe sales conversation.
 - `docs/SERVICE-SCOPE-WORKSHEET.md` — worksheet for defining client work, controls, reporting and costs.
+- `docs/GO-LIVE-BLOCKERS.md` — current release gates and verified/unverified status.
+- `docs/PRIVACY-DATA-DECISIONS.md` — decisions required before handling customer information.
 
 ## Current launch status
 
@@ -27,4 +29,4 @@ Do not treat the automation as production-ready until the form-to-master flow, f
 
 ## Launch checklist
 
-See the [Operations Playbook](docs/OPERATIONS.md), [Client Onboarding Checklist](docs/CLIENT-ONBOARDING.md), [Launch Test Plan](docs/LAUNCH-TEST-PLAN.md), [Sales Call Guide](docs/SALES-CALL-GUIDE.md), and [Service Scope Worksheet](docs/SERVICE-SCOPE-WORKSHEET.md).
+See the [Go-Live Blockers](docs/GO-LIVE-BLOCKERS.md), [Privacy and Data Decisions](docs/PRIVACY-DATA-DECISIONS.md), [Operations Playbook](docs/OPERATIONS.md), [Client Onboarding Checklist](docs/CLIENT-ONBOARDING.md), [Launch Test Plan](docs/LAUNCH-TEST-PLAN.md), [Sales Call Guide](docs/SALES-CALL-GUIDE.md), and [Service Scope Worksheet](docs/SERVICE-SCOPE-WORKSHEET.md).
