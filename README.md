@@ -14,6 +14,9 @@ BookedBack helps businesses organize existing inquiries, identify follow-up oppo
 - `docs/PRIVACY-DATA-DECISIONS.md` — decisions required before handling customer information.
 - `docs/PILOT-PROPOSAL-TEMPLATE.md` — scope and approval template for a controlled first-client pilot.
 - `docs/FIRST-CLIENT-OUTREACH.md` — honest prospecting email, call opener and discovery questions.
+- `docs/FIRST-14-DAY-CUSTOMER-SPRINT.md` — a focused first-customer prospecting plan.
+- `docs/PROSPECT-FIT-SCORECARD.md` — qualification rules and automatic hold conditions.
+- `docs/PROSPECT-TRACKER-TEMPLATE.md` — a simple B2B prospect tracker without customer lead data.
 
 ## Current launch status
 
