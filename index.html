@@ -5,10 +5,16 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>BookedBack | Lead Recovery for Growing Businesses</title>
-<meta name="description" content="BookedBack helps businesses recover missed calls, follow up with leads and turn more opportunities into customers.">
+<meta name="description" content="BookedBack helps businesses organize missed calls and inquiries, manage approved follow-up, and track responses and appointments.">
+<meta property="og:title" content="BookedBack | Lead Recovery for Growing Businesses">
+<meta property="og:description" content="A better process for organizing inquiries, managing approved follow-up and tracking results.">
+<meta name="theme-color" content="#14233e">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Arial,sans-serif;color:#17243b;line-height:1.6}
+a:focus-visible{outline:3px solid #18a879;outline-offset:3px}
+.skip-link{position:absolute;left:-9999px;top:8px;background:white;color:#14233e;padding:10px 14px;z-index:10}
+.skip-link:focus{left:8px}
 header{padding:22px 8%;display:flex;justify-content:space-between;align-items:center}
 .logo{font-size:28px;font-weight:800;color:#14233e}
 .logo span{color:#18a879}
@@ -45,10 +51,11 @@ nav a{margin:0 7px;font-size:14px}
 </style>
 </head>
 <body>
+<a class="skip-link" href="#main-content">Skip to content</a>
 
 <header>
 <div class="logo">Booked<span>Back</span></div>
-<nav>
+<nav aria-label="Main navigation">
 <a href="#services">Services</a>
 <a href="#how">How It Works</a>
 <a href="#pricing">Pricing</a>
@@ -56,6 +63,7 @@ nav a{margin:0 7px;font-size:14px}
 </nav>
 </header>
 
+<main id="main-content">
 <div class="hero">
 <h1>Stop Losing Leads. Start Winning Back Business.</h1>
 <p>You're already spending time and money attracting customers. BookedBack helps you reconnect with the ones who slipped through the cracks.</p>
@@ -193,6 +201,7 @@ Have a question? Email us at
 contactbookedback@gmail.com
 </a>
 </p></section>
+</main>
 
 <footer>
 <p>© 2026 BookedBack. All rights reserved.</p>
