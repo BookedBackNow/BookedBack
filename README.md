@@ -12,6 +12,8 @@ BookedBack helps businesses organize existing inquiries, identify follow-up oppo
 - `docs/SERVICE-SCOPE-WORKSHEET.md` — worksheet for defining client work, controls, reporting and costs.
 - `docs/GO-LIVE-BLOCKERS.md` — current release gates and verified/unverified status.
 - `docs/PRIVACY-DATA-DECISIONS.md` — decisions required before handling customer information.
+- `docs/PILOT-PROPOSAL-TEMPLATE.md` — scope and approval template for a controlled first-client pilot.
+- `docs/FIRST-CLIENT-OUTREACH.md` — honest prospecting email, call opener and discovery questions.
 
 ## Current launch status
 
