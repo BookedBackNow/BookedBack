@@ -8,6 +8,8 @@ BookedBack helps businesses organize existing inquiries, identify follow-up oppo
 - `docs/OPERATIONS.md` — internal lead-handling and reporting procedure.
 - `docs/CLIENT-ONBOARDING.md` — checklist for confirming a client's workflow before launch.
 - `docs/LAUNCH-TEST-PLAN.md` — step-by-step checks for verifying the intake integration before launch.
+- `docs/SALES-CALL-GUIDE.md` — discovery call questions and a safe sales conversation.
+- `docs/SERVICE-SCOPE-WORKSHEET.md` — worksheet for defining client work, controls, reporting and costs.
 
 ## Current launch status
 
@@ -25,4 +27,4 @@ Do not treat the automation as production-ready until the form-to-master flow, f
 
 ## Launch checklist
 
-See [Operations Playbook](docs/OPERATIONS.md) and [Client Onboarding Checklist](docs/CLIENT-ONBOARDING.md).
+See the [Operations Playbook](docs/OPERATIONS.md), [Client Onboarding Checklist](docs/CLIENT-ONBOARDING.md), [Launch Test Plan](docs/LAUNCH-TEST-PLAN.md), [Sales Call Guide](docs/SALES-CALL-GUIDE.md), and [Service Scope Worksheet](docs/SERVICE-SCOPE-WORKSHEET.md).
