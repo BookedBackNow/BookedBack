@@ -9,8 +9,10 @@ This is the current release gate. A box should be checked only after the result 
 - [x] Website source exists in the public GitHub repository.
 - [x] Navigation links and section anchors checked for missing or duplicate IDs.
 - [x] FAQ added to explain permission controls and no-guarantee policy.
+- [x] Consultation form notice added: no customer lead details should be submitted through it.
 - [x] Basic accessibility improvements added: skip link, main landmark, labeled navigation and visible keyboard focus.
 - [ ] Confirm the published GitHub Pages URL loads on desktop and mobile.
+- [ ] Confirm the public consultation form works and routes requests to the intended inbox.
 - [ ] Confirm consultation form opens and submissions reach the intended owner.
 - [ ] Add a reviewed privacy notice and terms before collecting customer information through the public site.
 
