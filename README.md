@@ -17,6 +17,7 @@ BookedBack helps businesses organize existing inquiries, identify follow-up oppo
 - `docs/FIRST-14-DAY-CUSTOMER-SPRINT.md` — a focused first-customer prospecting plan.
 - `docs/PROSPECT-FIT-SCORECARD.md` — qualification rules and automatic hold conditions.
 - `docs/PROSPECT-TRACKER-TEMPLATE.md` — a simple B2B prospect tracker without customer lead data.
+- `docs/LOCAL-PROSPECT-SHORTLIST.md` — an initial researched list of South Jersey home-service business prospects.
 
 ## Current launch status
 
