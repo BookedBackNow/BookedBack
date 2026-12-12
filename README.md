@@ -18,6 +18,7 @@ BookedBack helps businesses organize existing inquiries, identify follow-up oppo
 - `docs/PROSPECT-FIT-SCORECARD.md` — qualification rules and automatic hold conditions.
 - `docs/PROSPECT-TRACKER-TEMPLATE.md` — a simple B2B prospect tracker without customer lead data.
 - `docs/LOCAL-PROSPECT-SHORTLIST.md` — an initial researched list of South Jersey home-service business prospects.
+- `docs/FIRST-10-PROSPECT-CALL-NOTES.md` — personalized opening lines and discovery-call prompts for the first 10 prospects.
 
 ## Current launch status
 
