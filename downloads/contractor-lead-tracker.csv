@@ -1,0 +1,4 @@
+"Lead ID","Date received","Source","Customer reference","Service requested","Contact permission","Approved channel","Estimate status","Last contact date","Next action","Next action date","Response status","Appointment status","Assigned owner","Outcome"
+"SAMPLE-001","2026-12-01","Website form","FICTIONAL-001","HVAC estimate","Approved","Email","Open","2026-12-02","Ask if estimate questions remain","2026-12-05","Awaiting reply","None","Estimator","Open"
+"SAMPLE-002","2026-12-03","Missed call","FICTIONAL-002","Plumbing inquiry","Unknown","Review required","Not quoted","","Hold pending permission review","","No contact","None","Office","On hold"
+"SAMPLE-003","2026-12-04","Estimate list","FICTIONAL-003","Roof repair","Do not contact","None","Declined","2026-12-05","Do not contact","","Declined","None","Office","Closed"
