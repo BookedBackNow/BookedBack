@@ -33,9 +33,19 @@ h2{font-size:34px;margin-bottom:18px}
 .dark{background:#f3f6fa}
 .price{font-size:34px;font-weight:800;color:#18a879;margin:12px 0}
 .card ul{text-align:left;padding-left:20px;margin-top:15px;color:#596579}
-.pricing .card{text-align:center}
-.pricing .card ul{text-align:left}
+.pricing .card{display:flex;flex-direction:column;text-align:center;position:relative;padding:30px}
+.pricing .card ul{text-align:left;margin-bottom:24px}
 .featured{border:2px solid #18a879}
+.pricing .price small{font-size:16px;color:#596579;font-weight:600}
+.pricing .launch-offer{margin:-13px auto 28px;max-width:720px;background:#e8f6f0;border:1px solid #b2e2d0;color:#1d5447;padding:12px 18px;border-radius:8px}
+.pricing .recommended{align-self:center;font-size:12px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:#0e7357;background:#def3ea;padding:5px 12px;border-radius:999px;margin:0 0 10px}
+.pricing .card:not(.featured) h3{margin-top:39px}
+.plan-btn{margin-top:auto;display:block;text-decoration:none;border:1px solid #16856a;border-radius:7px;padding:12px 16px;color:#126f59;font-weight:bold;text-align:center}
+.featured .plan-btn{background:#16856a;color:#fff}
+.plan-btn:hover{background:#dff3eb}
+.featured .plan-btn:hover{background:#117058}
+.pricing .note{max-width:850px;margin:24px auto 0}
+@media(max-width:650px){.pricing .card:not(.featured) h3{margin-top:0}}
 .steps{max-width:850px;margin:auto;text-align:left}
 .step{padding:20px 0;border-bottom:1px solid #dce2eb}
 .step h3{margin-bottom:6px}
@@ -142,58 +152,67 @@ nav a{margin:0 7px;font-size:14px}
 </div>
 <div class="step">
 <h3>How do we get started?</h3>
-<p>Request a consultation. We'll learn about your lead sources and current process, then confirm whether the service is a good fit and agree on the scope before onboarding.</p>
+<p>Request a free, no-obligation consultation. We'll learn about your lead sources and current process, then confirm whether the service is a good fit and agree on the scope before onboarding.</p>
 </div>
 </div>
 </section>
 
 <section id="pricing" class="pricing">
 <h2>Simple Monthly Plans</h2>
-<p class="intro">Start with the level of lead recovery support your business needs.</p>
+<p class="intro">Recover more opportunities from the leads you already have. Choose a plan based on how many eligible inquiries your business needs help following up with.</p>
+<p class="launch-offer"><strong>Launch offer:</strong> No setup fee for our first five new clients.</p>
 <div class="cards">
 <div class="card">
 <h3>Starter</h3>
 <div class="price">$299<small>/mo</small></div>
 <p>For smaller businesses ready to improve follow-up.</p>
 <ul>
+<li><strong>Up to 50 eligible leads per month</strong></li>
 <li>One lead source</li>
-<li>Lead organization</li>
-<li>Follow-up management</li>
+<li>Lead organization and personalized follow-up management</li>
+<li>Response tracking</li>
 <li>Monthly activity report</li>
 </ul>
+<a class="plan-btn" href="#contact">Ask About Starter</a>
 </div>
 <div class="card featured">
+<p class="recommended">Recommended</p>
 <h3>Growth</h3>
 <div class="price">$499<small>/mo</small></div>
 <p>For growing businesses with more opportunities to recover.</p>
 <ul>
+<li><strong>Up to 150 eligible leads per month</strong></li>
 <li>Up to two lead sources</li>
-<li>Lead organization</li>
-<li>Ongoing follow-up management</li>
-<li>Response tracking</li>
+<li>Lead organization and ongoing follow-up campaigns</li>
+<li>Interested prospect identification and response tracking</li>
+<li>Appointment coordination</li>
 <li>Monthly performance report</li>
 </ul>
+<a class="plan-btn" href="#contact">Ask About Growth</a>
 </div>
 <div class="card">
 <h3>Premium</h3>
 <div class="price">$799<small>/mo</small></div>
 <p>For businesses that need broader follow-up support.</p>
 <ul>
+<li><strong>Up to 300 eligible leads per month</strong></li>
 <li>Up to three lead sources</li>
-<li>Expanded lead recovery process</li>
-<li>Follow-up management</li>
-<li>Response and appointment tracking</li>
+<li>Expanded lead organization and follow-up campaigns</li>
+<li>Response tracking and appointment coordination</li>
+<li>Priority support</li>
+<li>Weekly performance reports</li>
 <li>Monthly strategy review</li>
 </ul>
+<a class="plan-btn" href="#contact">Ask About Premium</a>
 </div>
 </div>
-<p class="note">Proposed starting prices. Final services, lead volumes and communication costs will be agreed upon before onboarding.</p>
+<p class="note">Monthly limits apply to unique, eligible leads approved for follow-up. Exact service scope, contact permissions, channels, scheduling process and any third-party communication costs are agreed before onboarding. The free consultation and first-five-client setup-fee waiver do not guarantee bookings or revenue.</p>
 </section>
 
 <section class="cta" id="contact">
 <h2>How Many Opportunities Are You Missing?</h2>
 <p>Let's look at your current follow-up process and see where BookedBack could help your business recover more opportunities.</p>
-<a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSd310TNpbzrrDwARxKC5Lg3azyvT7lLldrz3rROZc6qdFKd2Q/viewform?usp=dialog" target="_blank">Request a Consultation</a>
+<a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSd310TNpbzrrDwARxKC5Lg3azyvT7lLldrz3rROZc6qdFKd2Q/viewform?usp=dialog" target="_blank">Request a Free Consultation</a>
 
 <p class="note" style="color:#d5deeb;max-width:650px;margin:18px auto 0;">This form is for consultation requests only. Please do not submit customer lead details or sensitive information. Lead-handling services begin only after the scope, permissions and data-transfer process are agreed.</p>
 
